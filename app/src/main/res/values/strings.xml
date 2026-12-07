@@ -1,28 +1,81 @@
 <resources>
     <string name="app_name">NewsApplication</string>
-    <string name="Greetings_for_login1">Welcome to NewsApp!</string>
-    <string name="Greetings_for_login2">There are lots of interesting news waiting for you here</string>
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
-    <string name="app_description">
-    <b>NewsApp – Smart News Aggregator</b>\n\n
-    NewsApp is a modern news reader with clean UI and seamless navigation. Powered by News API with <b>MVVM</b> architecture and <b>Material3</b> design.\n\n
-    <b>✨ Key Features</b>\n
-    • <b>Categorized News Feed</b>: Browse news by sections\n
-    • <b>Article Details</b>: Full content with save option\n
-    • <b>Bookmarks</b>: Save favorites for offline\n
-    • <b>Dark/Light</b>: Material3 themes support
-</string>
-    <string name="home">home</string>
-    <string name="share">share</string>
-    <string name="bookmarks">bookmarks</string>
-    <string name="profile">profile</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_bookmark">Bookmark</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_no_image">No image</string>
 
-    <string name="no_internet">No internet connection</string>
-    <string name="retrying">Check your connection and try again.</string>
-    <string name="try_again">Try again</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">There are lots of interesting news waiting for you here</string>
+    <string name="login_sign_in">Sign in</string>
+    <string name="login_privacy_hint">Local accounts only. Passwords are stored hashed.</string>
 
-    <string name="no_bookmarks">Nothing in Bookmarks</string>
-    <string name="no_bookmarks_yet">Nothing in Bookmarks yet</string>
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Enjoy your time with curated news and personal bookmarks</string>
+    <string name="register_submit">Create account</string>
+    <string name="register_back_to_login">Back to sign in</string>
 
+    <string name="field_username">Username</string>
+    <string name="field_email">Email</string>
+    <string name="field_password">Password</string>
+
+    <string name="error_empty_login">Please enter username</string>
+    <string name="error_invalid_login">3-20 chars (letters, numbers, ._-)</string>
+    <string name="error_empty_email">Please enter email</string>
+    <string name="error_invalid_email">Enter a valid email</string>
+    <string name="error_empty_password">Please enter password</string>
+    <string name="error_invalid_password">Password must contain 8+ characters, 1 uppercase, 1 lowercase, 1 number, no spaces</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="error_username_taken">Username already taken</string>
+    <string name="error_email_taken">Email already registered</string>
+    <string name="error_not_signed_in">Please sign in again</string>
+    <string name="error_article_not_found">Article is no longer available</string>
+    <string name="error_news_unavailable">Unable to load news</string>
+    <string name="error_invalid_api_key">NewsAPI key is missing or invalid. Put NEWS_API_KEY in local.properties and rebuild.</string>
+    <string name="error_news_rate_limit">NewsAPI daily limit reached. Try again tomorrow.</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_load_news_title">Could not load news</string>
+    <string name="error_article_unavailable_title">Article unavailable</string>
+    <string name="error_article_unavailable_message">This article could not be opened.</string>
+
+    <string name="news_title">NewsApp</string>
+    <string name="news_offline_title">No internet connection</string>
+    <string name="news_offline_message">Check your connection and try again.</string>
+    <string name="news_empty_title">No articles</string>
+    <string name="news_empty_message">Nothing in this category right now.</string>
+    <string name="action_try_again">Try again</string>
+
+    <string name="category_apple">Apple</string>
+    <string name="category_tesla">Tesla</string>
+    <string name="category_us_business">US Business</string>
+    <string name="category_techcrunch">TechCrunch</string>
+    <string name="category_wsj">WSJ</string>
+
+    <string name="article_title">Article</string>
+    <string name="article_open_original">Open original article</string>
+    <string name="article_meta">%1$s  •  %2$s</string>
+    <string name="article_unknown_author">Unknown author</string>
+    <string name="article_unknown_source">Unknown source</string>
+    <string name="bookmark_saved">Saved to bookmarks</string>
+    <string name="bookmark_removed">Removed from bookmarks</string>
+
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmarks_empty_title">Nothing in Bookmarks</string>
+    <string name="bookmarks_empty_message">Save articles from the feed to read them later, even offline.</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_guest">Guest</string>
+    <string name="profile_no_email">No email</string>
+    <string name="profile_logout">Log out</string>
+    <string name="profile_theme">Theme: %1$s</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="profile_description">NewsApp is a news reader with categorized feeds, article details, per-user bookmarks and Material 3 theming. Architecture: Compose, MVI and Koin.</string>
 </resources>
